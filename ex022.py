@@ -1,0 +1,7 @@
+nome = str(input('Digite seu nome completo: '))
+nome_dividido = nome.split()
+nome_junto = ''.join(nome_dividido)
+print(f'Nome Somente maiusculo: {nome.upper()}')
+print(f'Nome somente minusculo: {nome.lower()}')
+print(len(nome_junto))
+print(f'Primeiro nome tem {len(nome_dividido[0])} letras')

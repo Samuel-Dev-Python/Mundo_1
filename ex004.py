@@ -1,0 +1,10 @@
+palavra = input('Digite algo: ')
+print(f'O tipo primitivo desse valor é {type(palavra)}')
+
+print(f'So tem espaço? {palavra.isspace()}')
+print(f'é um número? {palavra.isnumeric()}')
+print(f'É alfabetico? {palavra.isalpha()}')
+print(f'É alfanúmerico? {palavra.isalnum()}')
+print(f'Esta em maiúsculas? {palavra.isupper()}')
+print(f'Esta em minusculas? {palavra.islower()}')
+print(f'Esta capitalizado? {palavra.istitle()}')

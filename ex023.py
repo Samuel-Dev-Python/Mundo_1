@@ -1,0 +1,6 @@
+num = str(input('Digite um número de 0 a 9999: '))
+num = num.split()
+print(f'Unidade: {num[0][3]}')
+print(f'Dezena: {num[0][2]}')
+print(f'Centena: {num[0][1]}')
+print(f'Milhar: {num[0][0]}')
